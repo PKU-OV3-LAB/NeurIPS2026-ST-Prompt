@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.DS_Store
+outputs/
+output/
+data/
+pretrained/
+*.pt
+*.pth
+*.pkl
+*.log
