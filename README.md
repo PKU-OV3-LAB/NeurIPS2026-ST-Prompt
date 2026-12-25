@@ -67,11 +67,10 @@ The following results were obtained with a single NVIDIA 4090 GPU:
 If you find our paper and code useful, please cite:
 
 ```bibtex
-@inproceedings{xu2026stprompt,
+@inproceedings{xucross,
   title={Cross-Domain Knowledge Separation and Positive Transmission for Noisy Domain Incremental Learning},
   author={Xu, Kunlun and Cai, Zhengyuan and Zhou, Jiahuan},
-  booktitle={Advances in Neural Information Processing Systems},
-  year={2026}
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems}
 }
 ```
 
