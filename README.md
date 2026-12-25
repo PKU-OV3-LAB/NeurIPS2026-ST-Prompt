@@ -9,6 +9,8 @@ Kunlun Xu<sup>*</sup>&emsp; Zhengyuan Cai<sup>*</sup>&emsp; Jiahuan Zhou<sup>†
 </div>
 
 <p align="center">
+  <a href="https://zhoujiahuan1991.github.io/pub/NeurIPS2026_Cross-Domain-Knowledge-Separation.pdf">
+<img src="https://img.shields.io/badge/Paper-PDF-red" alt="Paper PDF"></a>
   <img src="https://img.shields.io/badge/NeurIPS-2026-blue" alt="NeurIPS 2026">
   <a href="https://github.com/PKU-OV3-LAB/NeurIPS2026-ST-Prompt"><img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FPKU-OV3-LAB%2FNeurIPS2026-ST-Prompt&amp;label=ST-Prompt&amp;icon=github&amp;color=%233d8bfd" alt="ST-Prompt"></a>
 </p>
